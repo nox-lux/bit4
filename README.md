@@ -1,5 +1,7 @@
 # bit4 : a 4-bit calculator (schematic + verilog)
 
+(view project timeline [here](timeline.md))
+
 > bit4 is a simple 4-bit computer made from scratch. it is capable of adding and subtracting numbers (for now).  
 > the schematic was designed in [Digital](https://github.com/hneemann/digital).  
 > the current model is being tested on the Vicharak Shrike Lite.

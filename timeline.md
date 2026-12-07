@@ -11,7 +11,8 @@
 
 ### 3. registers (16/11/26): made using D flip-flops
 ![directory](images/register_1.png) 
-**followed by the reorganization of the 4-bit adder/subtractor:**![[adder improved.png]]
+**followed by the reorganization of the 4-bit adder/subtractor:**
+![directory](images/adder_improved.png) 
    
 **and finally, pairing the registers with the ALU.**
 ![directory](images/alu_register.png) 
