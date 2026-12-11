@@ -19,8 +19,8 @@ HALT
 
 ## requirements:
 - [Go Configure Software Hub](https://www.renesas.com/en/software-tool/go-configure-software-hub)
-- [Thonny](https://thonny.org/) (supports MicroPython)
-- [mpremote](https://pypi.org/project/mpremote/) (install via `pip` in a venv)
+- [Thonny](https://thonny.org/) (GUI, supports MicroPython)
+- [mpremote](https://pypi.org/project/mpremote/) (CLI, install via `pip` in a venv)
 
 ## building:
 - download `cpu_core.v`, `cpu_top.v`, `uart_tx.v`,
@@ -38,4 +38,4 @@ HALT
 | GPIO4_OUT [PIN 17] | Output         | uart_tx    |
 
 - click **Generate Bitstream**.
-- flashing \<WIP>
+- flashing: run `main.py` using `mpremote run src/main.py`; make sure the binary file within `main.py` corresponds to the bitstream you've added to the FPGA.
